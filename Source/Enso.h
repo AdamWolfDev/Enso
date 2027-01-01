@@ -26,9 +26,9 @@ typedef struct {
     Module *modules;
 } Program;
 
-void ArenaCreate();
-void ArenaDelete();
-void ArenaAllocate();
+Arena ArenaCreate();
+void ArenaDelete(Arena arena);
+void *ArenaAllocate(Arena arena, u64 size);
 void Print();
 
 void Lex();
