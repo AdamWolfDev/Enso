@@ -15,6 +15,7 @@ typedef void *Arena;
 
 typedef struct {
     Arena arena;
+    Arena arena_diagnostics;
     u8 *source_path;
     u64 source_size;
     u8 *source_data;
@@ -29,7 +30,6 @@ typedef struct {
 Arena ArenaCreate();
 void ArenaDelete(Arena arena);
 void *ArenaAllocate(Arena arena, u64 size);
-void Print();
 
 void Lex();
 void Parse();

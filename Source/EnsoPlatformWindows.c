@@ -39,8 +39,5 @@ void *ArenaAllocate(Arena arena, u64 size) {
     return result;
 }
 
-void Print() {
-}
-
 void Main() {
 }
